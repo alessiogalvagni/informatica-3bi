@@ -6,17 +6,22 @@ public class TabellinaDelNumero {
         Scanner tastiera = new Scanner(System.in);
 
         int numero;
+        
         System.out.println("Inserire il numero: ");
         numero = tastiera.nextInt();
+        
 
-        int moltiplicatore = 1;
-        int risultato = numero * moltiplicatore;
-
-        while (risultato == numero*10) {
+        for (int i = 1; i<=10; i++) {
             
-            System.out.println(numero +"X"+ moltiplicatore +"="+ risultato);
-            moltiplicatore = moltiplicatore + 1;
-            risultato = numero * moltiplicatore;
+            System.out.println();
+            System.out.println(numero +" X "+ i +" = "+ (numero*i));
+        }
+        
+        System.out.print("Al contrario: ");
+
+        for (int j = 10; j>=1; j--) {
+            
+            System.out.print( (numero*j) + ("7 "));
         }
     }
 }
